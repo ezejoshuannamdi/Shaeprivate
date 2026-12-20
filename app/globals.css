@@ -33,3 +33,24 @@
 .adult-confirm input{width:17px;height:17px;flex:none;margin:1px 0 0;accent-color:#ff4f91}
 .auth-error{margin:14px 0;padding:12px 14px;border:1px solid #a33b5d;border-radius:10px;background:#35101f;color:#ffe0eb;font-size:12px;line-height:1.6}
 .auth-card button:disabled{opacity:.65;cursor:wait}
+
+/* High-contrast editorial headings for the red / black / pink identity */
+.hero h1,.about h2,.membership h2,.plan h3,.auth-card h1{
+  font-weight:800;
+  letter-spacing:-.035em;
+  text-shadow:0 5px 28px rgba(255,55,126,.18);
+}
+.hero h1 i{
+  color:#ff5c98;
+  font-weight:800;
+  text-shadow:0 0 28px rgba(255,76,145,.28);
+}
+.about h2,.membership h2{
+  color:#fff4f8;
+  text-decoration:underline;
+  text-decoration-color:#ff4f91;
+  text-decoration-thickness:3px;
+  text-underline-offset:10px;
+}
+.plan h3{color:#ff9abc;font-weight:800}
+.eyebrow{color:#ff6da5;font-weight:800}
