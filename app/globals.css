@@ -28,3 +28,8 @@
 .support-response-note{display:block;line-height:1.55;margin-top:12px}
 @media(max-width:600px){.support-widget{left:10px}.support-launcher{padding:12px 13px}.support-launcher-label{font-size:11px}.support-panel{width:min(290px,calc(100vw - 28px))}}
 @media(prefers-reduced-motion:reduce){.support-pulse,.support-panel{animation:none!important}.support-launcher,.support-email{transition:none}}
+
+.adult-confirm{display:flex;align-items:flex-start;gap:10px;margin:18px 0;color:#d8cfe1;font-size:12px;line-height:1.6}
+.adult-confirm input{width:17px;height:17px;flex:none;margin:1px 0 0;accent-color:#b99cff}
+.auth-error{margin:14px 0;padding:12px 14px;border:1px solid #8c465c;border-radius:10px;background:#321a25;color:#ffd9e2;font-size:12px;line-height:1.6}
+.auth-card button:disabled{opacity:.65;cursor:wait}
