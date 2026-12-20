@@ -42,7 +42,7 @@ export default function Signup() {
         setError(result.error.message || "We could not create your account. Check your details and try again.");
         return;
       }
-      router.replace("/account");
+      router.replace("/");
       router.refresh();
     } catch {
       setError("Sign-up could not be completed. Please check your connection and try again.");
