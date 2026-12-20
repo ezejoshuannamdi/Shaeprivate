@@ -1,0 +1,9 @@
+export default function Home() {
+ return <main>
+  <nav className="nav"><a className="logo" href="/">SHÆ<span>FANPAGE</span></a><div><a href="#about">About</a><a href="#membership">Membership</a><a className="navbtn" href="mailto:support@shaefanpage.com">Contact</a></div></nav>
+  <section className="hero"><div className="eyebrow">THE OFFICIAL CREATOR COMMUNITY · 18+</div><h1>Your private<br/><i>world with Shae.</i></h1><p className="lead">A members-only destination for exclusive creator updates, personal moments and premium experiences. Join the list to be first to know when membership opens.</p><div className="buttons"><a className="primary" href="#membership">Explore membership</a><a className="outline" href="mailto:support@shaefanpage.com">Get in touch</a></div><div className="safe">✦ Adults 18+ only&nbsp; · &nbsp;Private membership&nbsp; · &nbsp;Respect & consent first</div></section>
+  <section id="about" className="about"><div className="eyebrow">WELCOME TO MY SPACE</div><h2>A little more personal.<br/>A lot more exclusive.</h2><p>ShaeFanpage is being prepared as a secure international creator membership. The experience is designed for adult fans, with clear membership terms, privacy safeguards and manual payment review.</p></section>
+  <section id="membership" className="membership"><div className="eyebrow">MEMBERSHIP</div><h2>Something special is coming.</h2><p>Membership plans and approved payment instructions will appear here once launch checks are complete.</p><div className="notice"><b>Pre-launch</b><br/>Subscriptions and content access are not yet enabled. Please do not send money or payment details to anyone claiming to represent this page.</div></section>
+  <footer>© {new Date().getFullYear()} ShaeFanpage · Adults 18+ only · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></footer>
+ </main>;
+}
