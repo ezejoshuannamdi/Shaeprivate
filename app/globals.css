@@ -54,3 +54,15 @@
 }
 .plan h3{color:#ff9abc;font-weight:800}
 .eyebrow{color:#ff6da5;font-weight:800}
+
+/* Gift card payment form */
+.gift-payment{max-width:760px;margin:54px auto 20px;padding:clamp(22px,5vw,42px);border:1px solid #8d3457;border-radius:24px;background:linear-gradient(145deg,#210d18,#0c080b 78%);box-shadow:0 22px 70px #0007}
+.gift-payment h2{font:800 clamp(30px,5vw,44px)/1.1 'Playfair Display',serif;color:#fff;margin:14px 0}
+.gift-payment>p{max-width:680px;color:var(--muted);font-size:13px;line-height:1.8}
+.gift-form{margin-top:26px}.gift-form select,.gift-form input[type=email],.gift-form input[type=file]{display:block;width:100%;margin-top:8px;padding:14px 15px;border:1px solid #71304a;border-radius:10px;background:#0b070a;color:white;font:inherit}
+.gift-form select option{background:#10080d;color:white}.gift-form input[type=file]{font-size:12px}
+.gift-warning{display:flex;gap:11px;margin:20px 0;padding:15px;border:1px solid #9b4966;border-radius:12px;background:#2a101b;color:#f2dce5;font-size:12px;line-height:1.7}
+.gift-warning input{width:17px;height:17px;flex:none;margin-top:2px;accent-color:#ff4f91}
+.gift-form button{width:100%;border:0;cursor:pointer;margin-top:8px}.gift-form button:disabled{opacity:.6;cursor:wait}
+.gift-success{padding:14px;border:1px solid #387b59;border-radius:10px;background:#10271c;color:#c8f5d8;font-size:13px;line-height:1.6}
+.gift-foot{font-size:11px!important;color:#bcaab3!important}.per-month{font-size:12px;color:#cbb9c2;font-weight:500}
