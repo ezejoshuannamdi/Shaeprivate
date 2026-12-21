@@ -23,7 +23,7 @@ export default function Login() {
         setError(result.error.message || "Email or password is incorrect. Please try again.");
         return;
       }
-      router.replace("/account");
+      router.replace("/subscribe");
       router.refresh();
     } catch {
       setError("Login could not be completed. Please check your connection and try again.");
