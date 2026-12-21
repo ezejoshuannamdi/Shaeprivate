@@ -66,3 +66,13 @@
 .gift-form button{width:100%;border:0;cursor:pointer;margin-top:8px}.gift-form button:disabled{opacity:.6;cursor:wait}
 .gift-success{padding:14px;border:1px solid #387b59;border-radius:10px;background:#10271c;color:#c8f5d8;font-size:13px;line-height:1.6}
 .gift-foot{font-size:11px!important;color:#bcaab3!important}.per-month{font-size:12px;color:#cbb9c2;font-weight:500}
+
+/* Subscription support popup */
+.support-modal-backdrop{position:fixed;inset:0;z-index:2000;display:grid;place-items:center;padding:18px;background:rgba(0,0,0,.78);backdrop-filter:blur(7px);overflow-y:auto}
+.support-modal{width:min(100%,650px);max-height:calc(100vh - 36px);overflow-y:auto;border:1px solid #a83b66;border-radius:22px;background:#10080d;box-shadow:0 24px 90px #000c;animation:supportPanelIn .22s ease-out both}
+.support-modal-top{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:12px;padding:16px 20px;background:linear-gradient(120deg,#35101f,#160b12);border-bottom:1px solid #71304a}
+.support-modal-top>div{display:flex;flex-direction:column;gap:4px;flex:1}.support-modal-top strong{font-size:14px}.support-modal-top small{font-size:11px;color:#c8aab6}
+.support-modal-icon{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#ff4f91;color:#17070e;font-size:18px}
+.support-modal-close{border:0;background:transparent;color:#ffd5e3;font-size:28px;line-height:1;cursor:pointer;padding:2px 8px}
+.support-modal .gift-payment{margin:0;border:0;border-radius:0;box-shadow:none;padding:clamp(20px,4vw,32px)}
+@media(max-width:600px){.support-modal-backdrop{padding:8px}.support-modal{max-height:calc(100vh - 16px);border-radius:16px}}
