@@ -1,6 +1,6 @@
-# ShaeFanpage
+# SophiaFanpage
 
-Pre-launch Next.js website for the ShaeFanpage creator membership project.
+Pre-launch Next.js website for the SophiaFanpage creator membership project.
 
 ## Current status
 - Responsive public landing page and legal placeholder pages.
