@@ -12,13 +12,13 @@ export default function SupportWidget() {
           <div className="support-panel-head">
             <span className="support-live-dot" />
             <div>
-              <strong>ShaeFanpage Support</strong>
+              <strong>SophiaFanpage Support</strong>
               <small>We’re here to help</small>
             </div>
             <button className="support-close" onClick={() => setOpen(false)} aria-label="Close support panel">×</button>
           </div>
           <p>Need help with your account or membership? Send our support team a message.</p>
-          <a className="support-email" href="mailto:shaehaesicks20@gmail.com?subject=ShaeFanpage%20Support">
+          <a className="support-email" href="mailto:elroicarlos41@gmail.com?subject=SophiaFanpage%20Support">
             <span aria-hidden="true">✉</span> Email support
           </a>
           <small className="support-response-note">For your security, never email passwords or gift-card PINs.</small>
