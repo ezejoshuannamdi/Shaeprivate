@@ -53,14 +53,14 @@ export default function Signup() {
 
   return <main>
     <nav className="nav">
-      <a className="logo" href="/">SHÆ<span>FANPAGE</span></a>
+      <a className="logo" href="/">SOPHIA<span>FANPAGE</span></a>
       <div><a href="/subscribe">Membership</a><a href="/login">Log in</a></div>
     </nav>
     <section className="auth-wrap">
       <div className="auth-card">
         <div className="eyebrow">JOIN THE COMMUNITY · 18+</div>
         <h1>Create your account</h1>
-        <p>Set up your ShaeFanpage member profile.</p>
+        <p>Set up your SophiaFanpage member profile.</p>
         <form onSubmit={handleSubmit}>
           <label className="field">Display name
             <input name="name" placeholder="Your name" autoComplete="name" maxLength={80} required />
