@@ -34,14 +34,14 @@ export default function Login() {
 
   return <main>
     <nav className="nav">
-      <a className="logo" href="/">SHÆ<span>FANPAGE</span></a>
+      <a className="logo" href="/">SOPHIA<span>FANPAGE</span></a>
       <div><a href="/subscribe">Membership</a><a href="/signup">Sign up</a></div>
     </nav>
     <section className="auth-wrap">
       <div className="auth-card">
         <div className="eyebrow">WELCOME BACK</div>
         <h1>Log in</h1>
-        <p>Access your ShaeFanpage member account.</p>
+        <p>Access your SophiaFanpage member account.</p>
         <form onSubmit={handleSubmit}>
           <label className="field">Email address
             <input type="email" name="email" placeholder="you@example.com" autoComplete="email" required />
